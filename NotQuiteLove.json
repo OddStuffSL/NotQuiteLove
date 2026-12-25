@@ -47,7 +47,7 @@
       },
       "6":{
          "title":"Chapter 6",
-         "volume":"1",
+         "volume":"2",
          "groups":{
             "Odd Stuff":"/proxy/api/imgchest/chapter/ej7mrjnaa4d"
          },
@@ -55,7 +55,7 @@
       },
       "7":{
          "title":"Chapter 7",
-         "volume":"1",
+         "volume":"2",
          "groups":{
             "Odd Stuff":"/proxy/api/imgchest/chapter/na7kgqdwb48"
          },
@@ -63,7 +63,7 @@
       },
       "8":{
          "title":"Chapter 8",
-         "volume":"1",
+         "volume":"2",
          "groups":{
             "Odd Stuff":"/proxy/api/imgchest/chapter/pg73xvrzz7r"
          },
@@ -71,7 +71,7 @@
       },
       "10":{
          "title":"Chapter 10",
-         "volume":"1",
+         "volume":"2",
          "groups":{
             "Odd Stuff":"/proxy/api/imgchest/chapter/9p4np63d5yn"
          },
@@ -79,11 +79,19 @@
       },
       "11":{
          "title":"Chapter 11",
-         "volume":"1",
+         "volume":"2",
          "groups":{
             "Odd Stuff":"/proxy/api/imgchest/chapter/qb4zae36lyj"
          },
          "last_updated":"1795412849"
+      },
+      "12":{
+         "title":"Chapter 12",
+         "volume":"2",
+         "groups":{
+            "Odd Stuff":"/proxy/api/imgchest/chapter/a7kzxwz5k78"
+         },
+         "last_updated":"1798181241"
       }
    }
 }
